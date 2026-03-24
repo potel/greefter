@@ -1,0 +1,12 @@
+# Compiled binaries
+greefter
+*.o
+
+# Output files
+*.txt
+*.out
+*.dat
+*.pdf
+
+# macOS
+.DS_Store
