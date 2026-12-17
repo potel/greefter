@@ -1,0 +1,152 @@
+#### Input file for code greefter, to be used for gft calculations  ##### 
+
+# Numerical parameters
+points 2000  # number of points for the representation of functions
+lagpoints 30 # number of points of the Lagrange mesh
+radius 30    # radius for the representation of functions (fm)
+lag_box 30   # size of the Lagrange mesh (fm)
+theta_points  100 # number of angular points
+lmin 0   # smaller partial wave for projectile-target system
+lmax 10 # larger partial wave for projectile-target system
+ltransfer 1 # larger orbital angular momentum for x+target composite system (transferred orbital angular momentum)
+width 0.  # energy width in MeV (can be used to convolute the results over a Lorentzian for averaging). Default: 0.
+remnant 1  # true or 1 : include remnant term, false or 0 : do not include remnant term. Default: true 
+only_direct 0 # true or 1 : perform only "direct" calculation, false or 0 : perform full GFT calculation. Default: false
+kondel 1 # 1: use Koning Delaroche optical potential for potentials 1,2. 0: use potentials defined in the input
+
+# output files
+fl_output  ./results/output.out  #general output 
+fl_elastic ./results/elastic-x.out   #elastic cross section
+fl_ps ./results/ps.out   #phase shifts 
+fl_cross_dE cross_3.txt # differential cross section as a function of energy, in mb/MeV  
+fl_cross_dEdL cross_dEdL_KD.txt # differential cross section as a function of energy and angular momentum, in mb/MeV
+fl_cross_direct  fl_cross_direct.txt # differential cross section of the "direct" reaction as a function of energy, in mb
+fl_cross_direct_dL  fl_cross_direct_dL.txt # differential cross section of the "direct" reaction as a function of energy and angular momentum, in mb
+fl_cross_eb    cross_eb_3.txt
+fl_cross_eb_dL  fl_cross_eb_dL.txt
+fl_cross_total  fl_cross_total.txt
+
+fl_source  fl_source.txt # source term of the x-cluster wavefunction
+fl_cluster_wf  fl_cluster_wf.txt #  x-cluster wavefunction
+fl_hm   fl_hm.txt  # Hussein-McVoy wavefunction
+
+### description of incident 2-cluster system a=x+b
+### x is the cluster absorbed by the target, b is the 
+### detected (spectator) cluster
+
+Z_x 0  # number of protons of cluster x
+N_x 1      # number of neutrons of cluster x
+Z_b 1   # number of protons of cluster b
+N_b 0   # number of neutrons of cluster b
+a_binding 2.22 # binding energy of cluster x in projectile a
+
+
+
+## target system
+Z_target   42   # number of protons of target nucleus
+N_target   53   # number of neutrons of target nucleus
+
+
+## energy of the projectile in lab frame
+energy_lab 12.5
+
+## range of energies of detected b cluster
+emin 5.1
+emax 15.
+estep 0.3
+
+# Potentials
+
+Potentials-Start
+
+
+# optical potential for projectile a (incoming)
+id 0                                                     
+RealVolume   99.
+ImaginaryVolume   0.
+RealSpinOrbit     	0.
+ImaginarySpinOrbit   0.
+RealSurface  0.
+ImaginarySurface   17.
+RadiusRealVolume       5.11
+RadiusCoulomb           5.93                    
+RadiusImaginaryVolume  6.45                        
+DifusivityRealVolume 0.85                     
+DifusivityImaginaryVolume  0.695             	      	
+RadiusSpinOrbit 1.2                             	    
+DifusivitySpinOrbit 	0.65                                  
+RadiusImaginarySurface   5.98                    
+DifusivityImaginarySurface  0.64
+
+***************
+
+
+# optical potential for detected b-cluster (outgoing)
+id 1                                                     
+RealVolume   53.2157
+ImaginaryVolume   1.6
+RealSpinOrbit     	0.
+ImaginarySpinOrbit   0.
+RealSurface  0.
+ImaginarySurface   8.4
+RadiusRealVolume       5.5
+RadiusCoulomb          5.5                     
+RadiusImaginaryVolume  5.5                        
+DifusivityRealVolume 0.65                     
+DifusivityImaginaryVolume  0.65             	      	
+RadiusSpinOrbit 5.5                             	    
+DifusivitySpinOrbit 	0.65                                  
+RadiusImaginarySurface   5.5                    
+DifusivityImaginarySurface  0.65 
+
+***************
+
+# (x-target) optical potential between absorbed cluster and target
+id 2                                                     
+RealVolume   51.262
+ImaginaryVolume   0.160152
+RealSpinOrbit     	0.
+ImaginarySpinOrbit   0.
+RealSurface  0.
+ImaginarySurface   4.30959
+RadiusRealVolume       5.5
+RadiusCoulomb          5.5                     
+RadiusImaginaryVolume  5.5                        
+DifusivityRealVolume 0.65                     
+DifusivityImaginaryVolume  0.65             	      	
+RadiusSpinOrbit 5.5                             	    
+DifusivitySpinOrbit 	0.65                                  
+RadiusImaginarySurface   5.5                    
+DifusivityImaginarySurface  0.53
+
+***************
+
+
+
+# binding potential for 2-cluster projectile a
+id 3                                                     
+RealVolume   50.
+ImaginaryVolume   0.
+RealSpinOrbit     	0.
+ImaginarySpinOrbit   0.
+RealSurface  0.
+ImaginarySurface   0.
+RadiusRealVolume       0.4
+RadiusCoulomb          0.4                    
+RadiusImaginaryVolume  0.4                        
+DifusivityRealVolume 0.6                     
+DifusivityImaginaryVolume  0.6             	      	
+RadiusSpinOrbit 1.2                             	    
+DifusivitySpinOrbit 	0.65                                  
+RadiusImaginarySurface   6.6                    
+DifusivityImaginarySurface  0.65 
+
+***************
+
+Potentials-End
+
+
+
+J_A 2.5
+parity_A 1
+threshold 7.4

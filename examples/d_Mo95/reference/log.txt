@@ -1,0 +1,119 @@
+ Reading parameters from parameters.dat
+4 Potentials have been read
+****************************************************************
+************ Performing full GFT calculation *******************
+****************************************************************
+
+************ Massess and charges for a(=x+b)+target *******************
+Projectile a=x+b:
+x (absorbed): Z=0, N=1
+b (detected): Z=1, N=0
+Target:
+Z=42, N=53
+reduced masses: 
+target-a: 1.95876,  target-x: 0.989583,  residual-b: 0.989691,  x-b: 0.5
+************************************************************************
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++  overwriting input potentials 1,2 with KD optical potentials  ++
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Energy of cluster b (detected): 5.1 MeV. Energy of cluster x (absorbed): 4.97485 MeV
+transferred orbital angular momentum: 0  absorption cross section: 2.04084 mb/MeV     elastic breakup cross section: 2.06042 mb/MeV
+
+Energy of cluster b (detected): 5.4 MeV. Energy of cluster x (absorbed): 4.67794 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.98745 mb/MeV     elastic breakup cross section: 1.68171 mb/MeV
+
+Energy of cluster b (detected): 5.7 MeV. Energy of cluster x (absorbed): 4.38103 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.88321 mb/MeV     elastic breakup cross section: 1.08013 mb/MeV
+
+Energy of cluster b (detected): 6 MeV. Energy of cluster x (absorbed): 4.08412 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.72001 mb/MeV     elastic breakup cross section: 0.529426 mb/MeV
+
+Energy of cluster b (detected): 6.3 MeV. Energy of cluster x (absorbed): 3.78722 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.53014 mb/MeV     elastic breakup cross section: 0.303334 mb/MeV
+
+Energy of cluster b (detected): 6.6 MeV. Energy of cluster x (absorbed): 3.49031 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.36187 mb/MeV     elastic breakup cross section: 0.495049 mb/MeV
+
+Energy of cluster b (detected): 6.9 MeV. Energy of cluster x (absorbed): 3.1934 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.24811 mb/MeV     elastic breakup cross section: 0.986426 mb/MeV
+
+Energy of cluster b (detected): 7.2 MeV. Energy of cluster x (absorbed): 2.89649 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.1934 mb/MeV     elastic breakup cross section: 1.5122 mb/MeV
+
+Energy of cluster b (detected): 7.5 MeV. Energy of cluster x (absorbed): 2.59959 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.18077 mb/MeV     elastic breakup cross section: 1.73287 mb/MeV
+
+Energy of cluster b (detected): 7.8 MeV. Energy of cluster x (absorbed): 2.30268 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.18584 mb/MeV     elastic breakup cross section: 1.40051 mb/MeV
+
+Energy of cluster b (detected): 8.1 MeV. Energy of cluster x (absorbed): 2.00577 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.18691 mb/MeV     elastic breakup cross section: 0.665684 mb/MeV
+
+Energy of cluster b (detected): 8.4 MeV. Energy of cluster x (absorbed): 1.70887 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.16886 mb/MeV     elastic breakup cross section: 0.263185 mb/MeV
+
+Energy of cluster b (detected): 8.7 MeV. Energy of cluster x (absorbed): 1.41196 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.12495 mb/MeV     elastic breakup cross section: 1.04826 mb/MeV
+
+Energy of cluster b (detected): 9 MeV. Energy of cluster x (absorbed): 1.11505 MeV
+transferred orbital angular momentum: 0  absorption cross section: 1.05813 mb/MeV     elastic breakup cross section: 2.69504 mb/MeV
+
+Energy of cluster b (detected): 9.3 MeV. Energy of cluster x (absorbed): 0.818144 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.979895 mb/MeV     elastic breakup cross section: 2.92178 mb/MeV
+
+Energy of cluster b (detected): 9.6 MeV. Energy of cluster x (absorbed): 0.521237 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.902529 mb/MeV     elastic breakup cross section: 0.528531 mb/MeV
+
+Energy of cluster b (detected): 9.9 MeV. Energy of cluster x (absorbed): 0.22433 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.822225 mb/MeV     elastic breakup cross section: 3.2578 mb/MeV
+
+Energy of cluster b (detected): 10.2 MeV. Energy of cluster x (absorbed): -0.0725773 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.0514824 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 10.5 MeV. Energy of cluster x (absorbed): -0.369485 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.00221421 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 10.8 MeV. Energy of cluster x (absorbed): -0.666392 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000736119 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 11.1 MeV. Energy of cluster x (absorbed): -0.963299 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000564065 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 11.4 MeV. Energy of cluster x (absorbed): -1.26021 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000517979 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 11.7 MeV. Energy of cluster x (absorbed): -1.55711 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.00049075 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 12 MeV. Energy of cluster x (absorbed): -1.85402 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000466959 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 12.3 MeV. Energy of cluster x (absorbed): -2.15093 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000444035 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 12.6 MeV. Energy of cluster x (absorbed): -2.44784 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.00042172 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 12.9 MeV. Energy of cluster x (absorbed): -2.74474 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000400222 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 13.2 MeV. Energy of cluster x (absorbed): -3.04165 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000379861 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 13.5 MeV. Energy of cluster x (absorbed): -3.33856 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000361013 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 13.8 MeV. Energy of cluster x (absorbed): -3.63546 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000344144 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 14.1 MeV. Energy of cluster x (absorbed): -3.93237 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000329851 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 14.4 MeV. Energy of cluster x (absorbed): -4.22928 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.00031894 mb/MeV     elastic breakup cross section: nan mb/MeV
+
+Energy of cluster b (detected): 14.7 MeV. Energy of cluster x (absorbed): -4.52619 MeV
+transferred orbital angular momentum: 0  absorption cross section: 0.000312538 mb/MeV     elastic breakup cross section: nan mb/MeV

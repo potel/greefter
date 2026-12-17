@@ -10,3 +10,23 @@ greefter
 
 # macOS
 .DS_Store
+
+# Scratch / large local files (not part of the code)
+*.tar.gz
+*.zip
+filoshell/
+c1
+s1
+m1
+m11
+m2
+m22
+m3
+m4
+p2
+z
+fl_hm
+results/
+
+# Keep the example input and its reference output
+!examples/**
